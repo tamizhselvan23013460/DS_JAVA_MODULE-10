@@ -16,11 +16,10 @@ To design and implement a java program that helps an electric vehicle (EV) find 
 ## Program:
 ```
 /*
-Program to find the Fastest Route to a Charging Station using Dijkstra’s Algorithm
-Developed by: SWETHA M
-Register Number: 212223040223
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
-
 import java.util.*;
 
 public class EVChargingNavigation {
