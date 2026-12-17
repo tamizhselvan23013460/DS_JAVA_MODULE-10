@@ -16,9 +16,9 @@ To design and implement a java program that constructs a binary tree from given 
 ## Program:
 ```
 /*
-Program to constructs a binary tree from given level order input and counts the number of nodes 
-Developed by: SWETHA M
-Register Number: 212223040223
+Program to to count the number of digits in an integer
+Developed by: TAMIZHSELVAN B
+RegisterNumber:  212223230225
 */
 
 import java.util.*;
